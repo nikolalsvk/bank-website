@@ -4,13 +4,13 @@
 
 **A functioning bank app powered by Anima: [Live Demo](https://anima-bank-demo.netlify.app/)**
 
-In this tutorial, we redesigned SVBs banking dashboard using [Anima](https://www.animaapp.com)'s open source Component Library for Figma, then connected our data using [Strapi](https://strapi.io/)'s headless CMS.
+In this tutorial, we redesigned a banking dashboard using [Anima](https://www.animaapp.com)'s open source Component Library for Figma, then connected our data using [Strapi](https://strapi.io/)'s headless CMS.
 
 [Anima](https://www.animaapp.com) brings leading open source libraries like [Ant Design](https://ant.design/), [MUI](https://mui.com/), and [Recharts](https://recharts.org/) into Figma, enabling R&D teams to ship React apps faster than ever.
 
 [![](https://animaapp.s3.amazonaws.com/sample-files/bank-website/bank-app-cover.png)](https://anima-bank-demo.netlify.app/)
 
-**[Figma file](https://www.figma.com/file/TgxDJly8ucYyZv4MB8ONCw/SVB-web-app-redesign?node-id=0%3A1)**
+**[Figma file](https://www.figma.com/file/TgxDJly8ucYyZv4MB8ONCw/SVB-web-app-redesign?node-id=0%3A1)** (bank web app redesign)
 
 **[Youtube](https://www.youtube.com/watch?v=MzbolYUwjZI)**
 

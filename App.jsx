@@ -1,14 +1,14 @@
 import "./App.css";
 import React from "react";
 import { Switch, BrowserRouter as Router, Route } from "react-router-dom";
-import SVBHome from "./components/SVBHome";
+import BankHome from "./components/BankHome";
 
 function App() {
   return (
     <Router basename='/bank-website'>
       <Switch>
-        <Route path="/:path(|svb-home)">
-          <SVBHome/>
+        <Route path="/:path(|bank-home)">
+          <BankHome/>
         </Route>
       </Switch>
     </Router>

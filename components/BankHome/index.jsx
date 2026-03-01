@@ -6,12 +6,12 @@ import PLCard from "../PLCard";
 import SideBar from "../SideBar";
 import TransactionsCard from "../TransactionsCard";
 import WiresCard from "../WiresCard";
-import "./SVBHome.css";
+import "./BankHome.css";
 
-function SVBHome() {
+function BankHome() {
   return (
     <div className="container-center-horizontal">
-      <div className="svb-home screen">
+      <div className="bank-home screen">
         <SideBar />
         <div className="content">
           <div className="card-container">
@@ -40,4 +40,4 @@ function SVBHome() {
   );
 }
 
-export default SVBHome;
+export default BankHome;
